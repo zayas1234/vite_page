@@ -35,6 +35,31 @@
     --font-poppins: 'Poppins', sans-serif;
 }
 
+.font-poppins {
+  font-family: var(--font-poppins);
+}
+
+:root {
+  --bg-image: url("/public/gato/coding-man.jpg");
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  background-image: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), var(--bg-image);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), var(--bg-image);
+    color: #fff;
+  }
+}
+
 
 
 

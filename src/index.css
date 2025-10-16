@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+
+
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 200;
+  font-display: swap;
+  src: url("/fonst/Poppins/Poppins-ExtraLight.ttf") format("woff2");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonst/Poppins/Poppins-Regular.ttf") format("woff2");
+}
+@font-face {
+  font-family: Poppins;
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonst/Poppins/Poppins-SemiBold.ttf") format("woff2");
+}
+
+
+@theme {
+    --color-red: hsl(0, 100%, 50%);
+    --color-green: hsl(120, 100%, 50%);
+    --color-blue: hsl(240, 100%, 50%);
+    --color-yellow: hsl(60, 100%, 50%);
+    --color-purple: hsl(300, 100%, 50%);
+
+    --font-poppins: 'Poppins', sans-serif;
+}
+
+
+
+
